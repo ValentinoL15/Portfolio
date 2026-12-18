@@ -21,5 +21,51 @@
     "repo": "https://github.com/ValentinoL15/Breast-Cancer-Wisconsin",
     "demo": "https://breast-cancer-wisconsin.streamlit.app/",
     "nota": "Proyecto educativo: no es una herramienta de diagnóstico médico."
+  },
+  {
+    "id": "sublimatech",
+    "titulo": "Auditoría operativa y logística de un e-commerce textil (SUBLIMATECH)",
+    "categoria": "Análisis de datos",
+    "descripcion": "Pipeline ETL y dashboard para resolver un conflicto entre producción y logística por las demoras en las entregas. Los datos mostraron que el cuello de botella estaba en la línea de producción, no en el despacho.",
+    "tecnologias": [
+      "Python",
+      "pandas",
+      "SQL Server",
+      "SQLAlchemy",
+      "Power BI",
+      "DAX",
+      "pytest",
+      "GitHub Actions"
+    ],
+    "detalles": "ETL modular (extract / transform / load) sobre datos sucios de ventas, producción y logística, cargado en un Data Warehouse con tablas de hechos y dimensiones. Tests automáticos con pytest y CI.",
+    "resultados": [
+      { "metrica": "Retiro logístico", "valor": "12 h", "detalle": "promedio: logística no era la causa" },
+      { "metrica": "Buzo Canguro", "valor": "120 h", "detalle": "5× más que el resto del catálogo" },
+      { "metrica": "Defectuosos", "valor": "↓", "detalle": "tasa en baja mes a mes" }
+    ],
+    "repo": "https://github.com/ValentinoL15/SUBLIMATECH",
+    "nota": "Simulación de un entorno real de datos."
+  },
+  {
+    "id": "just-ventas",
+    "titulo": "Sistema end-to-end de ventas e inventario (SwissJust)",
+    "categoria": "Análisis de datos",
+    "descripcion": "Solución de Business Intelligence para una consultora independiente que controlaba el stock a mano: ahora tiene registro estructurado de ventas, rotación de productos, valor del stock inmovilizado y márgenes de ganancia.",
+    "tecnologias": [
+      "SQL Server",
+      "T-SQL",
+      "SSIS",
+      "SQL Server Agent",
+      "Power BI",
+      "DAX",
+      "Excel"
+    ],
+    "detalles": "Carga desde plantillas de Excel con SSIS, limpieza con stored procedures, modelo en estrella y dashboard en Power BI conectado por DirectQuery.",
+    "resultados": [
+      { "metrica": "Actualización", "valor": "12 h", "detalle": "automática con SQL Agent" },
+      { "metrica": "Modelo", "valor": "Estrella", "detalle": "2 tablas de hechos, 3 dimensiones" },
+      { "metrica": "KPIs ejecutivos", "valor": "5", "detalle": "stock, ventas y ganancia" }
+    ],
+    "repo": "https://github.com/ValentinoL15/JUST_Ventas"
   }
 ]
