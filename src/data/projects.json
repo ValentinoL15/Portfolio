@@ -1,0 +1,25 @@
+[
+  {
+    "id": "breast-cancer-wisconsin",
+    "titulo": "Clasificación de tumores de mama (Breast Cancer Wisconsin)",
+    "categoria": "Machine Learning",
+    "descripcion": "Modelo que predice si un tumor de mama es maligno o benigno a partir de características de los núcleos celulares. Se priorizó el recall de la clase maligna porque un falso negativo es el error más grave.",
+    "tecnologias": [
+      "Python",
+      "pandas",
+      "scikit-learn",
+      "FastAPI",
+      "Streamlit",
+      "Docker"
+    ],
+    "detalles": "Pipeline con RobustScaler + regresión logística balanceada, con umbral de decisión ajustado por validación cruzada.",
+    "resultados": [
+      { "metrica": "Recall (malignos)", "valor": "0.98", "detalle": "42 de 43 detectados" },
+      { "metrica": "Precision", "valor": "0.88" },
+      { "metrica": "ROC-AUC", "valor": "0.997" }
+    ],
+    "repo": "https://github.com/ValentinoL15/Breast-Cancer-Wisconsin",
+    "demo": "https://breast-cancer-wisconsin.streamlit.app/",
+    "nota": "Proyecto educativo: no es una herramienta de diagnóstico médico."
+  }
+]
